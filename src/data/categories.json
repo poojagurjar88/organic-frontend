@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Bakery",
+    "image": "/images/bakery.png"
+  },
+  {
+    "id": 2,
+    "title": "Coffee",
+    "image": "/images/coffee.png"
+  },
+  {
+    "id": 3,
+    "title": "Vegetables",
+    "image": "/images/vegetables.png"
+  },
+  {
+    "id": 4,
+    "title": "Fresh Fruits",
+    "image": "/images/fruit.png"
+  },
+  {
+    "id": 5,
+    "title": "Dairy",
+    "image": "/images/milk.png"
+  },
+  {
+    "id": 6,
+    "title": "Rice & Grains",
+    "image": "/images/rice.png"
+  }
+]
